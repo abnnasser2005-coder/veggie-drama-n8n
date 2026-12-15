@@ -1,0 +1,5 @@
+videos/
+node_modules/
+backup/
+*.log
+n8n_log.txt
